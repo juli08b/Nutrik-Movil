@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "MiAppNutrik",
+    "slug": "MiAppNutrik",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-image.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2E7D32"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-splash-screen",
+      "expo-router",
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "04e4c6aa-eaa0-4c02-bdcb-c077cf8f7bdf"
+      }
+    }
+  }
+}
